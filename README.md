@@ -70,3 +70,11 @@ Through this project, I practised writing structured Python programs, working wi
 Developed as part of the **Codomax Internship Project**.
 
 **Project:** Student Grade Analyzer Using Python
+
+
+
+## Application Screenshot
+
+Here is a screenshot of the Student Grade Analyzer running in the terminal.
+
+![Student Grade Analyzer](screenshots/sample_img.png)
